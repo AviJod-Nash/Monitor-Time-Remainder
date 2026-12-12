@@ -1,0 +1,8 @@
+{
+  "notification": {
+    "subtitle": "sound.mtr.notification",
+    "sounds": [
+      "mtr:notification"
+    ]
+  }
+}

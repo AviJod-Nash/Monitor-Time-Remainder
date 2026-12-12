@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "mtr",
+	"version": "${version}",
+	"name": "Monitor Time Reminder",
+	"description": "Adds a reminder in the game about taking a break from the screen",
+	"authors": [
+		"Avi_jod"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/mtr/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.avi.MonitorTimeReminder"
+		],
+		"client": [
+			"com.avi.client.MonitorTimeReminderClient"
+		],
+		"fabric-datagen": [
+			"com.avi.client.MonitorTimeReminderDataGenerator"
+		]
+	},
+	"mixins": [
+		"mtr.mixins.json",
+		{
+			"config": "mtr.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
