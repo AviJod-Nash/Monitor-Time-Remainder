@@ -1,6 +1,7 @@
-[![License](https://img.shields.io/badge/License-CC0-1.0-blue.svg)](LICENSE)
+[![License: CC0-1.0](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/Version-0.1.a-red)]()
 [![Minecraft](https://img.shields.io/badge/Minecraft-26.4-green)]()
+# Monitor Time Remainder
 
 Adds a small in-game reminder that you need to take a break (by default, every 2 hours with a 15-minute break).
 
