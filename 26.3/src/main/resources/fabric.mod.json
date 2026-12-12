@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "monitor-time-remainder",
+	"version": "${version}",
+	"name": "mrt",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Avi_jod"
+	],
+	"contact": {
+		"homepage": "",
+		"sources": "https://github.com/AviJod-Nash/Monitor-Time-Remainder.git"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/monitor-time-remainder/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.avi.MonitorTimeRemainder"
+		],
+		"client": [
+			"com.avi.client.MonitorTimeRemainder"
+		]
+	},
+	"mixins": [
+		"monitor-time-remainder.mixins.json",
+		{
+			"config": "monitor-time-remainder.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

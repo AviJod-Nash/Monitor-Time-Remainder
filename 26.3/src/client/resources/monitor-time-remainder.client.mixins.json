@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"package": "com.avi.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"TimeMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
